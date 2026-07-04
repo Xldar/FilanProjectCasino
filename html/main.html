@@ -1,0 +1,54 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="../html/main.html" />
+    <link rel="stylesheet" href="../css/secpage.css" />
+    <link rel="stylesheet" href="../css/playpage.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cazik d'Eldar</title>
+  </head>
+  <body class="body">
+    <div id="firstpage">
+      <h1 class="Welcome">Welcome to Cazik d'Eldar</h1>
+      <button type="button" class="singup" id="playNowBtn">Play Now</button>
+      <div class="sideimage">
+        <div class="text-content">
+          <p></p>
+        </div>
+        <img src="../Images/RealCasino.jpg" class="sideimage" />
+      </div>
+    </div>
+
+    <div id="signup-section" style="display: none">
+      <div class="registration-box">
+        <h2 style="color: white">Create Account</h2>
+        <input type="text" id="userName" placeholder="Enter Name" />
+        <input type="number" id="userMoney" placeholder="Deposit Amount" />
+        <button id="finalStartBtn">Start Playing</button>
+        <button id="BackBtn">Back</button>
+      </div>
+    </div>
+
+    <div id="play-page" style="display: none;">
+      <p>Player: <span id="display-name"></span></p>
+      <p>Balance: $<span id="display-money"></span></p>
+      <h4>select game to play</h4>
+      <button id="guessGame">FirstGame</button>
+      <button id="QWGame">10Game</button>
+      <button id="QWEGame">123Game</button>
+      <button id="playpageback">Back</button>
+    </div>
+
+    <!-- Link your JS file correctly at the bottom -->
+    <script src="../js/main.js"></script>
+    <script src="../js/playpage/namemoney.js"></script>
+  </body>
+</html>

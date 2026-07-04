@@ -1,0 +1,74 @@
+@keyframes pulseEffect {
+  0% {
+    transform: scale(1);
+    color: rgb(255, 255, 255);
+  }
+  50% {
+    transform: scale(1.05); /* Makes it 20% bigger */
+    color: rgb(255, 0, 0);          /* Changes color to gold */
+  }
+  100% {
+    transform: scale(1);    /* Back to normal size */
+    color: rgb(0, 255, 251);         /* Back to normal color */
+  }
+}
+@keyframes borderchanger {
+    0% {
+        border: 2px solid rgb(255, 0, 0);
+    }
+    25% {
+        border: 2px solid rgb(124, 218, 112);
+    }
+    50% {
+        border: 2px solid rgb(0, 106, 255);
+    }
+    100% {
+        border: 2px solid rgb(179, 0, 255);
+    }
+}
+
+#signup-section {
+    padding-top: 14%;
+}
+
+.registration-box {
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 40px;
+    border-radius: 20px;
+    width: 350px;
+    margin: 0 auto;
+    border: 2px solid blueviolet;
+    animation: borderchanger 10s infinite;
+    text-align: center;
+    
+    
+}
+
+.registration-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+#finalStartBtn {
+    width: 100%;
+    padding: 12px;
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    animation: pulseEffect 10s infinite;
+}
+#BackBtn {
+    margin-top: 30px;
+    background-color: black;
+    color: red;
+    border-radius: 12px;
+    border-color: white;
+    padding: 10px;
+    width: 100px;
+}

@@ -1,0 +1,70 @@
+@keyframes pulseEffect {
+  0% {
+    transform: scale(1);
+    color: rgb(34, 0, 255);
+  }
+  50% {
+    transform: scale(1.2); /* Makes it 20% bigger */
+    color: rgb(255, 0, 242);          /* Changes color to gold */
+  }
+  100% {
+    transform: scale(1);    /* Back to normal size */
+    color: rgb(0, 0, 255);         /* Back to normal color */
+  }
+}
+
+@keyframes ColorChanger {
+    0% {
+        color: azure;
+    }
+    25% {
+        color: blueviolet;
+    }
+    50% {
+        color: aquamarine;
+    }
+    75% {
+        color: brown;
+    }
+    100% {
+        color: chartreuse;
+    }
+}
+
+
+
+.Welcome {
+  text-align: center;
+  animation: ColorChanger 5s infinite;
+  padding-top: 19%;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  display: table; 
+  margin: 18% auto 0;
+  padding: 5px;
+  
+}
+.body{
+    background-image: url(../Images/BackGround.jpeg);
+    background-size: cover
+    
+
+    
+}
+.singup{
+    margin-top: 4px;
+    object-position: center;
+    margin-left: 48%;
+    animation: pulseEffect 1s infinite;
+    background-color: black;
+    text-decoration-style: double;
+}
+.sideimage {
+  position: absolute;
+  bottom: 0%;
+  left: 0%;
+  width: 200px;
+  
+}
+
+

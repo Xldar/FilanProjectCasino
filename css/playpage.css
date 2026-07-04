@@ -1,0 +1,109 @@
+@keyframes border {
+    0% {
+        border-color: blueviolet;
+    }
+    50% {
+        border-color: rgb(43, 202, 226);
+    }
+    100% {
+        border-color: rgb(255, 0, 204);
+    }
+    
+}
+#play-page {
+    padding-top: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Reusing your registration-box style for consistency */
+#play-page .stats-box {
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 30px;
+    border-radius: 20px;
+    width: 400px;
+    border: 2px solid blueviolet;
+    animation: borderchanger 10s infinite; /* Uses your existing animation */
+    text-align: center;
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.5);
+}
+
+/* Highlighting the Name and Money */
+#display-name {
+    font-weight: bold;
+    color: aquamarine;
+    text-shadow: 0 0 5px aquamarine;
+}
+
+#display-money {
+    font-weight: bold;
+    color: chartreuse;
+    font-size: 1.5rem;
+    text-shadow: 0 0 5px chartreuse;
+}
+
+/* Simple labels */
+#play-page p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+h4{
+    border-radius: 40px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    position: absolute;
+    left: 42%;
+    top: 20px;
+    padding: 15px;
+    border: 3px solid blueviolet;
+    animation: border 10s infinite
+    
+}
+#guessGame {
+    background-color: black;
+    padding: 10px;
+    margin-left: 350px;
+    top: 50px;
+    border-radius: 40px;
+    color: rgb(255, 255, 255);
+    border: 3px solid blueviolet;
+    animation: border 10s infinite
+    
+}
+#QWGame {
+    background-color: black;
+    padding: 10px;
+    margin-left: 550px;
+    top: 0%;
+    border-radius: 40px;
+    color: rgb(255, 255, 255);
+    border: 3px solid blueviolet;
+    animation: border 10s infinite
+    
+}
+#QWEGame {
+    background-color: black;
+    padding: 10px;
+    margin-left: 680px;
+    border-radius: 200px;
+    color: rgb(255, 255, 255);
+    border: 3px solid blueviolet;
+    animation: border 10s infinite
+    
+}
+#playpageback {
+    background-color: black;
+    padding: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-left: 700px;
+    margin-top: 300px;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    border: 3px solid rgb(226, 43, 43);
+    
+}
